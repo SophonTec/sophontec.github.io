@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "serve": "vite preview --port 4173 --strictPort",
+    "deploy": "bash scripts/deploy.sh",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
   },

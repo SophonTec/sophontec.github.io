@@ -27,11 +27,21 @@ Other scripts: `npm run lint` (TypeScript check), `npm run clean`.
 
 ## Deployment
 
-Every push to `main` builds the site and publishes it to GitHub Pages through
-[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+GitHub Pages serves the built site from the `gh-pages` branch; `main` holds the
+source. To publish an update:
+
+```bash
+npm run deploy
+```
+
+That builds the site, stages `dist/` into a fresh `gh-pages` commit and pushes it,
+so Pages picks the new build up automatically.
 
 - Live site: https://sophontec.github.io/
 - Repository: https://github.com/SophonTec/sophontec.github.io
+
+Note: this repository stores objects with SHA-256, which GitHub Actions runners
+cannot check out, so the build runs locally rather than in a workflow.
 
 ## Links used on the page
 
