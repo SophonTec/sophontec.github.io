@@ -1,0 +1,8 @@
+{
+  "name": "SophonTex",
+  "description": "SophonTex landing page with A.R.I.A and an interactive mouse-scrubbed 3D hero.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
